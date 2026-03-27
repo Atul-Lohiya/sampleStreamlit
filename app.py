@@ -107,4 +107,4 @@ with col2:
 
 st.sidebar.title("Settings")
 sideage = st.sidebar.slider("Age", 0, 100)
-st.write("Selected age:", sideage)
+st.write("Selected side age:", sideage)
